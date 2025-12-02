@@ -1,5 +1,4 @@
-import ru.ifellow.nikitin.Car;
-import ru.ifellow.nikitin.CarUtils;
+package ru.ifellow.nikitin;
 import ru.ifellow.nikitin.Subclasses.*;
 
 import java.util.ArrayList;
