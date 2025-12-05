@@ -23,7 +23,7 @@ public class Main {
 
         CarUtils.changeColor(cars, "Green", "Red");
         CarUtils.adjustEnginePower(cars, 10);
-        CarUtils.printCarsAfter2006(cars, 2006);
+        CarUtils.printCarsAfter(cars, 2006);
 
     }
 }

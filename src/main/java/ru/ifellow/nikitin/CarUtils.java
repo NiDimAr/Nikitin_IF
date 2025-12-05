@@ -7,7 +7,7 @@ public class CarUtils {
 
     private static final Logger logger = Logger.getLogger(CarUtils.class.getName());
 
-    public static void printCarsAfter2006(List<Car> cars, int minYear) {
+    public static void printCarsAfter(List<Car> cars, int minYear) {
         for (Car car : cars) {
             if (car.getYear() > minYear) {
                 logger.info("Современная машина:\n" + car.getInfo() + "\n");
