@@ -1,35 +1,34 @@
 package ru.ifellow.nikitin;
 
 import java.util.List;
+import java.util.logging.Logger;
 
 public class CarUtils {
 
-    //метод выборки машин по году
-    public static void printCarsAfter2006(List<Car> cars) {
+    private static final Logger logger = Logger.getLogger(CarUtils.class.getName());
+
+    public static void printCarsAfter2006(List<Car> cars, int minYear) {
         for (Car car : cars) {
-            if (car.getYear() > 2006) {
-                System.out.println(car.getInfo());
-                System.out.println();
+            if (car.getYear() > minYear) {
+                logger.info("Современная машина:\n" + car.getInfo() + "\n");
             } else {
-                System.out.println(car.getModel() + " - устаревший авто");
-                System.out.println();
+                logger.warning("Устаревший авто: " + car.getModel() + "\n");
             }
         }
     }
 
-    // метод меняющий цвет авто
-    public static void changeGreenToRed(List<Car> cars) {
+
+    public static void changeColor(List<Car> cars, String color, String updatedColor) {
         for (Car car : cars) {
-            if (car.getColor().equalsIgnoreCase("Green")) {
-                car.setColor("Red");
+            if (car.getColor().equalsIgnoreCase(color)) {
+                car.setColor(updatedColor);
             }
         }
     }
 
-    // метод занижающий мощность
+
     public static void adjustEnginePower(List<Car> cars, int percent) {
         if (percent < 1 || percent > 100) {
-            System.out.println("Ошибка: процент должен быть от 1 до 100");
             return;
         }
 
@@ -38,5 +37,4 @@ public class CarUtils {
             car.setEnginePower(newPower);
         }
     }
-
 }

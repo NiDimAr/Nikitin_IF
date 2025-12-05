@@ -1,5 +1,5 @@
-import ru.ifellow.nikitin.Car;
-import ru.ifellow.nikitin.CarUtils;
+package ru.ifellow.nikitin;
+
 import ru.ifellow.nikitin.Subclasses.*;
 
 import java.util.ArrayList;
@@ -7,7 +7,8 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        //It's Main origin
+
+
         List<Car> cars = new ArrayList<>();
         cars.add(new Lada("Granta", 2025, "Manual", "White", 1.6, 106, 160, "Standard"));
         cars.add(new Audi("A4", 2010, "Automatic", "Black", 2.0, 190, 140, "Premium"));
@@ -20,9 +21,9 @@ public class Main {
         cars.add(new Suzuki("Swift", 2012, "Manual", "Green", 1.2, 95, 140, "Standard"));
         cars.add(new BMW("M3", 2020, "Automatic", "Blue", 3.0, 480, 135, "Sport"));
 
-        CarUtils.changeGreenToRed(cars);
+        CarUtils.changeColor(cars, "Green", "Red");
         CarUtils.adjustEnginePower(cars, 10);
-        CarUtils.printCarsAfter2006(cars);
+        CarUtils.printCarsAfter2006(cars, 2006);
 
     }
 }

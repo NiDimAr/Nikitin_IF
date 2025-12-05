@@ -10,10 +10,8 @@ public class Suzuki extends Car {
                       double engineCapacity, int enginePower, int groundClearance,
                       String trim)
         {
-
             super(model, year, transmission, color, engineCapacity, enginePower,
                     groundClearance, trim);
-
         }
 
     @Override

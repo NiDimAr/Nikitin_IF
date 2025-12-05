@@ -8,8 +8,7 @@ public class Kia extends Car {
 
     public Kia(String model, int year, String transmission, String color,
                double engineCapacity, int enginePower, int groundClearance,
-               String trim)
-                {
+               String trim) {
         super(model, year, transmission, color, engineCapacity, enginePower, groundClearance, trim);
 
     }
